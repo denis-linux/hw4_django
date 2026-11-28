@@ -1,0 +1,6 @@
+body { font: 16px Arial, sans-serif; max-width: 760px; margin: 30px auto; padding: 0 16px; }
+nav { padding-bottom: 12px; border-bottom: 1px solid #ccc; }
+nav a { margin-right: 12px; }
+label, input, textarea { display: block; margin: 8px 0; }
+input, textarea { width: 100%; box-sizing: border-box; padding: 8px; font: inherit; }
+button { padding: 6px 12px; } dt { font-weight: bold; } dd { margin: 5px 0 15px; } .errors { color: #a00000; }
