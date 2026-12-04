@@ -1,4 +1,6 @@
 {% extends 'base.html' %}
 {% block title %}Термины{% endblock %}
-{% block content %}<h1>Термины</h1><form method="get" action="{% url 'terms' %}"><label for="q">Поиск по названию</label><input id="q" name="q" value="{{ q }}"><button>Найти</button></form>
-<dl>{% for item in items %}<dt>{{ item.term }}</dt><dd>{{ item.definition }}</dd>{% empty %}<p>{% if q %}Ничего не найдено{% else %}В справочнике нет записей{% endif %}</p>{% endfor %}</dl>{% endblock %}
+{% block content %}<h1>Термины</h1>
+<p><a href="{% url 'topic_add' %}">Создать тему</a> · <a href="{% url 'add' %}">Добавить термин</a></p>
+{% if items %}<dl>{% for item in items %}<dt>{{ item.term }} — {{ item.topic.name }}</dt><dd>{{ item.definition }}</dd>{% endfor %}</dl>{% else %}<p>В справочнике нет записей.</p>{% endif %}
+{% endblock %}
